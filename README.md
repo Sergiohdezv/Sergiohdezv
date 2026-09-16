@@ -30,7 +30,7 @@ Mi objetivo es convertirme en **desarrollador web full‑stack**.
 
 ## 🚀 Estudios, Intereses & Experiencia
 
-- 📚 **1º de DAW completado**
+- 📚 **2º de DAW completado**
 - 💡 Interesado en **backend**, **bases de datos** y **desarrollo web**
 - 🧩 Enfocado en escribir **código limpio y mantenible**
 - 🌱 Actualmente aprendiendo: **JavaScript**, **PHP**, **MySQL**, frameworks web
